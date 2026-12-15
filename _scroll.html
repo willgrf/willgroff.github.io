@@ -1,0 +1,34 @@
+<!-- Smooth-scroll the navbar links (index.html#about etc.) to their sections.
+     distill's own scripts block normal in-page anchor jumps, so we handle them here. -->
+<script>
+(function () {
+  function target(href) {
+    if (!href) return null;
+    var i = href.indexOf('#');
+    if (i < 0) return null;
+    var page = href.slice(0, i);
+    if (page && page !== 'index.html' && page !== './') return null;
+    return document.getElementById(decodeURIComponent(href.slice(i + 1)));
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="#"]');
+    if (!a) return;
+    var el = target(a.getAttribute('href'));
+    if (!el) return;
+    e.preventDefault();
+    e.stopPropagation();
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    history.pushState(null, '', '#' + el.id);
+    // close the mobile menu if it is open
+    var nav = document.querySelector('.distill-site-header .nav-right');
+    if (nav) nav.classList.remove('responsive');
+    var hdr = document.querySelector('.distill-site-header');
+    if (hdr) hdr.classList.remove('responsive');
+  }, true);
+  // Opening the page with a #section in the URL (e.g. a shared link)
+  window.addEventListener('load', function () {
+    var el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (el) setTimeout(function () { el.scrollIntoView({ block: 'start' }); }, 300);
+  });
+})();
+</script>

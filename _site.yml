@@ -1,0 +1,30 @@
+name: "personal-website"
+title: "William Groff"
+description: |
+  Personal website of William Groff, PhD student in Statistical Sciences at the University of Toronto.
+base_url: https://YOUR-GITHUB-USERNAME.github.io   # TODO: update once the repo exists
+output_dir: "docs"
+favicon: images/favicon.svg
+navbar:
+  logo:
+    image: images/favicon.svg
+    href: index.html
+  right:
+    - text: "About"
+      href: index.html#about
+    - text: "Education"
+      href: index.html#education
+    - text: "Research"
+      href: index.html#research
+    - text: "Teaching & Service"
+      href: index.html#teaching
+    - text: "Contact"
+      href: index.html#contact
+    - text: "CV"
+      href: files/William_Groff_CV.pdf
+output:
+  distill::distill_article:
+    theme: theme.css
+    includes:
+      after_body: _scroll.html
+exclude: ["README.md", "_source_materials"]

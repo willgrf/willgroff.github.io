@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <!-- PLACEHOLDER: replace with images/profile.jpg and update index.Rmd -->
+  <rect width="300" height="300" fill="#dfe6f0"/>
+  <circle cx="150" cy="118" r="58" fill="#9aabc4"/>
+  <path d="M50 300 C50 220 100 190 150 190 C200 190 250 220 250 300 Z" fill="#9aabc4"/>
+</svg>

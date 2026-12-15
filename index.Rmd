@@ -1,0 +1,171 @@
+---
+title: "William Groff"
+description: |
+  PhD Student, Department of Statistical Sciences, University of Toronto
+site: distill::distill_website
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+library(fontawesome)
+```
+
+<!--
+The whole site is this one page. Each "## Heading {#id}" is a section;
+the navbar links in _site.yml jump to these ids (e.g. index.html#research).
+If you rename or add a section, keep the {#id} and the navbar link in sync.
+-->
+
+<!-- Hide the default page title: the profile card shows the name instead -->
+<style>d-title, d-byline { display: none; }</style>
+
+:::::: {.profile-grid .l-page}
+
+::::: {.profile-card}
+<!-- PLACEHOLDER: put your photo in images/ and change the file name below -->
+![](images/profile.jpg)
+
+<div class="name">William Groff</div>
+
+PhD Student
+
+[Department of Statistical Sciences](https://www.statistics.utoronto.ca/)
+
+University of Toronto
+
+<div class="icons">
+[`r fa("linkedin")`](https://www.linkedin.com/in/william-groff/ "LinkedIn")
+[`r fa("file-lines")`](files/William_Groff_CV.pdf "CV")
+</div>
+
+<div class="email">`r fa("envelope")` william.groff [at] mail.utoronto.ca</div>
+:::::
+
+::::: {.profile-bio}
+
+## About {#about}
+
+I am a second-year PhD student in the Department of Statistical Sciences at the University of Toronto, supervised by Professors [Elena Tuzhilina](https://elenatuzhilina.github.io/) and [Jun Young Park](https://junjypark.github.io/). I develop statistical methods for high-dimensional biological data, with a focus on representing complex structure and combining information across different data sources. My current work studies how single-cell RNA sequencing data are generated, and uses that understanding to design batch correction methods with statistical guarantees. I am currently serving as the President of the [Statistics Graduate Student Union](https://sgsu-uoft.github.io/) for the 2026–2027 term, where I organize academic and social events and represent the student body in the [UTGSU](https://utgsu.ca/).
+
+Prior to this, I completed my Master's in Statistics at the University of Western Ontario under the supervision of Professors [Wenqing He](https://www.uwo.ca/stats/people/bios/wenqing-he.html) and [Pingzhao Hu](https://phulab.org/). I completed my Bachelor of Science at the University of Toronto, where I studied Mathematics and Statistics, graduating with high distinction.
+
+### Interests
+
+<ul class="tags">
+<li>Nonlinear dimension reduction</li>
+<li>Copula-based methods</li>
+<li>Integration of heterogeneous data</li>
+<li>Single-cell genomics</li>
+<li>Conformal inference</li>
+</ul>
+
+## Education {#education}
+
+<div class="entry"><span class="role">PhD in Statistical Sciences</span><span class="date">2025–present</span></div>
+<p class="entry-desc">University of Toronto · Supervisors: Elena Tuzhilina, Jun Young Park</p>
+
+<div class="entry"><span class="role">MSc in Statistical Sciences</span><span class="date">2025</span></div>
+<p class="entry-desc">University of Western Ontario · Supervisors: Wenqing He, Pingzhao Hu</p>
+
+<div class="entry"><span class="role">BSc, Specialist in Mathematics, Major in Statistics</span><span class="date">2024</span></div>
+<p class="entry-desc">University of Toronto · High distinction, Dean's List Scholar</p>
+
+### Awards
+
+<div class="entry small"><span class="role">Department of Statistics Doctoral Recruitment Award, University of Toronto</span><span class="date">2025</span></div>
+<div class="entry small"><span class="role">Western Graduate Research Scholarship</span><span class="date">2024–2025</span></div>
+<div class="entry small"><span class="role">The Coxeter Scholarship in Mathematics</span><span class="date">2023</span></div>
+<div class="entry small"><span class="role">Regents In-Course Scholarship II</span><span class="date">2022</span></div>
+<div class="entry small"><span class="role">Regents In-Course Scholarship I</span><span class="date">2021</span></div>
+
+## Research {#research}
+
+<!-- To add a project, copy one ":::: {.project}" block and edit it. Thumbnails go in images/. -->
+
+:::: {.project}
+![](images/project-scrnaseq.png)
+
+::: {.project-text}
+### Batch Correction for Single-Cell RNA Sequencing with Guarantees under a Generative Model
+
+<div class="meta">PhD research · University of Toronto · 2026–present</div>
+
+I am studying the data-generating process of single-cell RNA sequencing data and developing flexible batch correction methods with theoretical guarantees under this process. Advised by Professors [Elena Tuzhilina](https://elenatuzhilina.github.io/) and [Jun Young Park](https://junjypark.github.io/).
+:::
+::::
+
+:::: {.project}
+![](images/project-microbiome.png)
+
+::: {.project-text}
+### Improving Microbiome-Based Disease Outcome Predictions with Conformal Inference
+
+<div class="meta">MSc research · University of Western Ontario · 2024–2025</div>
+
+I used a hybrid CNN–LSTM model to predict health outcomes from temporal microbiome data, with conformal inference for uncertainty quantification. Advised by Professors [Wenqing He](https://www.uwo.ca/stats/people/bios/wenqing-he.html) and [Pingzhao Hu](https://phulab.org/).
+:::
+::::
+
+:::: {.project}
+![](images/project-covariance.png)
+
+::: {.project-text}
+### Generalized Linear Models for Covariance Estimation
+
+<div class="meta">Undergraduate summer research · University of Toronto · 2024</div>
+
+We built on existing work in covariance estimation by adapting the generalized linear model framework to covariance estimation problems. Supervised by Professor [Piotr Zwiernik](https://pzwiernik.github.io/), with Dongli Chen.
+:::
+::::
+
+### Talks
+
+<div class="entry"><span class="role">Robust Principal Component Analysis</span><span class="date">2026</span></div>
+<p class="entry-desc">DOSS Applied Reading Group, University of Toronto</p>
+
+<div class="entry"><span class="role">Matrix Completion via Singular Value Thresholding</span><span class="date">2025</span></div>
+<p class="entry-desc">DOSS Applied Reading Group, University of Toronto</p>
+
+<div class="entry"><span class="role">Improving Microbiome-Based Disease Outcome Predictions with Conformal Inference</span><span class="date">2025</span></div>
+<p class="entry-desc">Statistical Sciences M.Sc. Day, University of Western Ontario</p>
+
+<div class="entry"><span class="role">Generalized Linear Models for Covariance Estimation</span><span class="date">2024</span></div>
+<p class="entry-desc">Undergraduate Summer Research Presentations, University of Toronto</p>
+
+## Teaching & Service {#teaching}
+
+### Teaching
+
+<div class="entry"><span class="role">Teaching Assistant, Statistical Sciences, University of Toronto</span><span class="date">2025–present</span></div>
+<p class="entry-desc">STA314 (Statistical Machine Learning); Statistical Sciences Aid Centre (SSAC)</p>
+
+<div class="entry"><span class="role">Teaching Assistant, Statistical and Actuarial Sciences, University of Western Ontario</span><span class="date">2024–2025</span></div>
+<p class="entry-desc">DATASCI 1000 (Data Science Concepts); STATS 2244 (Statistics for Science); STATS 2141 (Applied Probability and Statistics for Engineers)</p>
+
+<div class="entry"><span class="role">Teaching Assistant, Mathematics, University of Toronto</span><span class="date">2021–2023</span></div>
+<p class="entry-desc">MAT135 (Calculus I); MAT136 (Calculus II)</p>
+
+### Mentorship
+
+<div class="entry"><span class="role">Project Mentor, University of Toronto</span><span class="date">2026</span></div>
+<p class="entry-desc">Mentored a team of undergraduate students through a research project in the University of Toronto Statistical Sciences Research Program [(UTSSRP)](https://utssrp.statistics.utoronto.ca/).</p>
+
+### Service
+
+<div class="entry"><span class="role">President, [Statistics Graduate Student Union (SGSU)](https://sgsu-uoft.github.io/)</span><span class="date">2026–2027</span></div>
+<p class="entry-desc">Organizing a wide variety of academic and social events for graduate students in the Department of Statistical Sciences.</p>
+
+<div class="entry"><span class="role">Organizing Committee, [Statistics Graduate Student Research Day](https://sgsu-uoft.github.io/ResearchDay2026/)</span><span class="date">2026</span></div>
+<p class="entry-desc">Assisted with organizing the Statistics Graduate Student Union's annual research day.</p>
+
+## Contact {#contact}
+
+`r fa("envelope")`&nbsp; william.groff [at] mail.utoronto.ca
+
+`r fa("location-dot")`&nbsp; Department of Statistical Sciences, University of Toronto, 700 University Avenue, Toronto, ON
+
+`r fa("file-lines")`&nbsp; [Download my CV](files/William_Groff_CV.pdf)
+
+:::::
+
+::::::

@@ -1,0 +1,159 @@
+/* Distill theme for William Groff's site.
+   Edit the values in the right-hand column. Same structure as the
+   SGSU dept_theme.css, plus custom rules at the bottom for the
+   profile card and project cards. */
+
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=Inter:wght@400;500;600&display=swap');
+
+html {
+  /*-- Main font sizes --*/
+  --title-size:      44px;
+  --body-size:       1.02rem;
+  --code-size:       14px;
+  --aside-size:      12px;
+  --fig-cap-size:    13px;
+  /*-- Main font colors --*/
+  --title-color:     #1E3765;
+  --header-color:    #1E3765;
+  --body-color:      rgba(0, 0, 0, 0.82);
+  --aside-color:     rgba(0, 0, 0, 0.6);
+  --fig-cap-color:   rgba(0, 0, 0, 0.6);
+  /*-- Fonts --*/
+  --heading-font:    "Source Serif 4", Georgia, serif;
+  --mono-font:       monospace;
+  --body-font:       "Inter", "Helvetica Neue", Arial, sans-serif;
+  --navbar-font:     "Inter", "Helvetica Neue", Arial, sans-serif;
+
+  /* custom variables used below */
+  --accent:          #1E3765;   /* U of T navy */
+  --accent-light:    #eef2f8;
+  --muted:           #5f6b7a;
+}
+
+.distill-site-header {
+  --title-size:      18px;
+  --text-color:      #1E3765;
+  --text-size:       15px;
+  --hover-color:     #3f6fb0;
+  --bkgd-color:      #ffffff;
+  border-bottom: 1px solid #e3e8ef;
+}
+.distill-site-header .logo img { max-height: 26px; }
+
+.distill-site-footer {
+  --text-color:      #5f6b7a;
+  --text-size:       13px;
+  --hover-color:     #1E3765;
+  --bkgd-color:      #f6f8fb;
+  border-top: 1px solid #e3e8ef;
+}
+
+/*-------------------- Custom styles --------------------*/
+
+a { color: var(--accent); }
+d-article a { border-bottom: none; text-decoration: underline; text-decoration-color: #b9c6da; text-underline-offset: 2px; }
+d-article a:hover { text-decoration-color: var(--accent); }
+d-article h2 { border-bottom: 1px solid #e3e8ef; padding-bottom: 0.3rem; margin-top: 2.2rem; }
+
+
+/* ---- Home page: sidebar profile + bio ---- */
+.profile-grid {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 3rem;
+  margin-top: 2.5rem;
+  align-items: start;
+}
+.profile-card { text-align: center; position: sticky; top: 80px; }
+.profile-card img {
+  width: 200px; height: 200px; object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 2px 10px rgba(30, 55, 101, 0.15);
+}
+.profile-card .name {
+  font-family: var(--heading-font); font-size: 1.7rem; font-weight: 700;
+  color: var(--accent); margin: 1rem 0 0.2rem; line-height: 1.2;
+}
+.profile-card p { margin: 0.15rem 0; color: var(--muted); font-size: 0.95rem; }
+.profile-card .icons { margin-top: 0.9rem; }
+.profile-card .icons a {
+  display: inline-block; margin: 0 0.35rem; text-decoration: none !important;
+}
+.profile-card .icons svg { width: 1.5em !important; height: 1.5em !important; fill: var(--accent) !important; }
+.profile-card .icons a:hover svg { fill: #3f6fb0 !important; }
+.profile-bio h2:first-child { margin-top: 0; }
+
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+.two-col ul { padding-left: 1.1rem; }
+.two-col h3 { margin-top: 0.5rem; }
+
+ul.edu { list-style: none; padding-left: 0; }
+ul.edu li { margin-bottom: 0.8rem; padding-left: 1.6rem; margin-left: 0; position: relative; }
+ul.edu li svg { position: absolute; left: 0; top: 0.2rem; width: 1.05em; fill: var(--accent); }
+ul.edu .meta { display: block; color: var(--muted); font-size: 0.9rem; }
+
+/* ---- Smooth scrolling for the navbar section links ---- */
+html { scroll-behavior: smooth; }
+d-article h2, d-article h3, d-article [id] { scroll-margin-top: 80px; }
+
+/* ---- Interests shown as small pills ---- */
+ul.tags { list-style: none; padding-left: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+ul.tags li { background: var(--accent-light); color: var(--accent); border-radius: 999px; padding: 0.2rem 0.8rem; font-size: 0.9rem; margin: 0; }
+
+/* Compact rows (Awards) */
+.entry.small { margin-top: 0.5rem; }
+.entry.small .role { font-weight: 500; }
+
+/* ---- Project cards (Research page) ---- */
+.project {
+  display: grid; grid-template-columns: 220px 1fr; gap: 1.5rem;
+  padding: 1.3rem 0; border-bottom: 1px solid #e3e8ef;
+}
+.project img { width: 100%; border-radius: 6px; }
+.project h3 { margin-top: 0 !important; font-size: 1.2rem; }
+.project .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 0.5rem; }
+.project p { margin: 0.3rem 0; }
+
+/* Small pill-shaped link buttons */
+.btn {
+  display: inline-block; margin: 0.4rem 0.4rem 0 0; padding: 0.15rem 0.7rem;
+  border: 1px solid var(--accent); border-radius: 999px;
+  font-size: 0.82rem; color: var(--accent) !important;
+  text-decoration: none !important;
+}
+.btn:hover { background: var(--accent); color: #fff !important; }
+.btn svg { fill: currentColor !important; width: 0.9em; height: 0.9em; vertical-align: -0.1em; margin-right: 0.25rem; }
+
+/* ---- Entry lists (Teaching, Talks) ---- */
+.entry { display: flex; justify-content: space-between; gap: 1rem; margin-top: 1.1rem; }
+.entry .role { font-weight: 600; }
+.entry .date { color: var(--muted); white-space: nowrap; font-size: 0.92rem; }
+.entry-desc { margin: 0.15rem 0 0; color: rgba(0,0,0,0.75); }
+
+/* ---- CV embed ---- */
+.cv-frame { width: 100%; height: 85vh; border: 1px solid #e3e8ef; border-radius: 6px; }
+
+/* ---- Mobile ---- */
+@media (max-width: 768px) {
+  .profile-grid, .two-col, .project { grid-template-columns: 1fr; gap: 1.2rem; }
+  .profile-card { position: static; }
+  .project img { max-width: 320px; }
+  .entry { flex-direction: column; gap: 0; }
+}
+
+/* distill adds large default margins to divs; tighten them inside custom blocks */
+.profile-grid > div, .two-col > div, .project > *, .project-text > :first-child { margin-top: 0 !important; margin-bottom: 0 !important; }
+.two-col { margin: 1.5rem 0 0 !important; }
+.project-text h3 { padding-top: 0; }
+ul.edu { margin-left: 0; }
+
+/* Email shown as text (name [at] domain) under the icon row */
+.profile-card .email { margin-top: 0.8rem; color: var(--muted); font-size: 0.88rem; }
+.profile-card .email svg { fill: var(--muted) !important; margin-right: 0.3rem; vertical-align: -0.1em; }
+
+/* Keep the navbar visible while scrolling (distill hides it on scroll-down by default) */
+.distill-site-header.headroom--unpinned, header.headroom--unpinned { transform: none !important; top: 0 !important; }
+
+/* distill's d-article uses overflow:hidden, which breaks the sticky profile card.
+   overflow-x: clip still hides horizontal overflow but allows sticky positioning. */
+d-article { overflow-x: clip !important; overflow-y: visible !important; contain: none !important; }
