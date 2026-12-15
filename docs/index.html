@@ -2310,6 +2310,25 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   .entry .date { color: var(--muted); white-space: nowrap; font-size: 0.92rem; }
   .entry-desc { margin: 0.15rem 0 0; color: rgba(0,0,0,0.75); }
 
+  /* ---- Course lists under an Education entry ----
+     Usage: <div class="courses"><span class="courses-label">Coursework</span><ul><li>…</li></ul></div> */
+  .courses { display: flex; align-items: baseline; gap: 0.75rem; margin: 0.5rem 0 0 !important; }
+  .courses-label {
+    flex-shrink: 0; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em;
+    text-transform: uppercase; color: var(--muted);
+  }
+  .courses ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .courses li {
+    margin: 0; padding: 0.1rem 0.65rem; font-size: 0.85rem; line-height: 1.5;
+    color: var(--accent); background: #fff;
+    border: 1px solid #d3dbe8; border-radius: 4px;
+  }
+  /* Optional unboxed note at the end of a course list (e.g. GPA) */
+  .courses li.note { border: none; background: none; padding-left: 0.25rem; color: var(--muted); font-style: italic; }
+  @media (max-width: 768px) {
+    .courses { flex-direction: column; gap: 0.35rem; }
+  }
+
   /* ---- CV embed ---- */
   .cv-frame { width: 100%; height: 85vh; border: 1px solid #e3e8ef; border-radius: 6px; }
 
@@ -2604,18 +2623,81 @@ Conformal inference
 <p class="entry-desc">
 University of Toronto · Supervisors: Elena Tuzhilina, Jun Young Park
 </p>
+<div class="courses">
+<span class="courses-label">Coursework</span>
+<ul>
+<li>
+Methods of Applied Statistics I &amp; II
+</li>
+<li>
+Advanced Computational Statistics I &amp; II
+</li>
+<li>
+Advanced Theory of Statistics
+</li>
+<li class="note">
+4.0/4.0 GPA
+</li>
+</ul>
+</div>
 <div class="entry">
 <span class="role">MSc in Statistical Sciences</span><span class="date">2025</span>
 </div>
 <p class="entry-desc">
 University of Western Ontario · Supervisors: Wenqing He, Pingzhao Hu
 </p>
+<div class="courses">
+<span class="courses-label">Coursework</span>
+<ul>
+<li>
+Generalized Linear Models
+</li>
+<li>
+Advanced Data Analysis
+</li>
+<li>
+Statistical Inference
+</li>
+<li>
+Advanced Probability Theory
+</li>
+<li>
+Statistical Computing
+</li>
+</ul>
+</div>
 <div class="entry">
 <span class="role">BSc, Specialist in Mathematics, Major in Statistics</span><span class="date">2024</span>
 </div>
 <p class="entry-desc">
 University of Toronto · High distinction, Dean’s List Scholar
 </p>
+<div class="courses">
+<span class="courses-label">Coursework</span>
+<ul>
+<li>
+Deep Learning
+</li>
+<li>
+Advanced Real Analysis I &amp; II
+</li>
+<li>
+Stochastic Processes
+</li>
+<li>
+Riemannian Geometry
+</li>
+<li>
+Statistical Learning I &amp; II
+</li>
+<li>
+Hamiltonian Mechanics
+</li>
+<li>
+Nonlinear Optimization
+</li>
+</ul>
+</div>
 <h3 id="awards">Awards</h3>
 <div class="entry small">
 <span class="role">Department of Statistics Doctoral Recruitment Award, University of Toronto</span><span class="date">2025</span>
@@ -2627,10 +2709,10 @@ University of Toronto · High distinction, Dean’s List Scholar
 <span class="role">The Coxeter Scholarship in Mathematics</span><span class="date">2023</span>
 </div>
 <div class="entry small">
-<span class="role">Regents In-Course Scholarship II</span><span class="date">2022</span>
+<span class="role">Regents Scholarship II</span><span class="date">2022</span>
 </div>
 <div class="entry small">
-<span class="role">Regents In-Course Scholarship I</span><span class="date">2021</span>
+<span class="role">Regents Scholarship I</span><span class="date">2021</span>
 </div>
 <h2 id="research">Research</h2>
 <!-- To add a project, copy one ":::: {.project}" block and edit it. Thumbnails go in images/. -->

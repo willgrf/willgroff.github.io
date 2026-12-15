@@ -130,6 +130,25 @@ ul.tags li { background: var(--accent-light); color: var(--accent); border-radiu
 .entry .date { color: var(--muted); white-space: nowrap; font-size: 0.92rem; }
 .entry-desc { margin: 0.15rem 0 0; color: rgba(0,0,0,0.75); }
 
+/* ---- Course lists under an Education entry ----
+   Usage: <div class="courses"><span class="courses-label">Coursework</span><ul><li>…</li></ul></div> */
+.courses { display: flex; align-items: baseline; gap: 0.75rem; margin: 0.5rem 0 0 !important; }
+.courses-label {
+  flex-shrink: 0; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--muted);
+}
+.courses ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.courses li {
+  margin: 0; padding: 0.1rem 0.65rem; font-size: 0.85rem; line-height: 1.5;
+  color: var(--accent); background: #fff;
+  border: 1px solid #d3dbe8; border-radius: 4px;
+}
+/* Optional unboxed note at the end of a course list (e.g. GPA) */
+.courses li.note { border: none; background: none; padding-left: 0.25rem; color: var(--muted); font-style: italic; }
+@media (max-width: 768px) {
+  .courses { flex-direction: column; gap: 0.35rem; }
+}
+
 /* ---- CV embed ---- */
 .cv-frame { width: 100%; height: 85vh; border: 1px solid #e3e8ef; border-radius: 6px; }
 

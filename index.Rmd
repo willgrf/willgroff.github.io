@@ -63,20 +63,51 @@ Prior to this, I completed my Master's in Statistics at the University of Wester
 
 <div class="entry"><span class="role">PhD in Statistical Sciences</span><span class="date">2025–present</span></div>
 <p class="entry-desc">University of Toronto · Supervisors: Elena Tuzhilina, Jun Young Park</p>
+<div class="courses">
+<span class="courses-label">Coursework</span>
+<ul>
+<li>Methods of Applied Statistics I & II</li>
+<li>Advanced Computational Statistics I & II</li>
+<li>Advanced Theory of Statistics</li>
+<li class="note">4.0/4.0 GPA</li>
+</ul>
+</div>
 
 <div class="entry"><span class="role">MSc in Statistical Sciences</span><span class="date">2025</span></div>
 <p class="entry-desc">University of Western Ontario · Supervisors: Wenqing He, Pingzhao Hu</p>
+<div class="courses">
+<span class="courses-label">Coursework</span>
+<ul>
+<li>Generalized Linear Models</li>
+<li>Advanced Data Analysis</li>
+<li>Statistical Inference</li>
+<li>Advanced Probability Theory</li>
+<li>Statistical Computing</li>
+</ul>
+</div>
 
 <div class="entry"><span class="role">BSc, Specialist in Mathematics, Major in Statistics</span><span class="date">2024</span></div>
 <p class="entry-desc">University of Toronto · High distinction, Dean's List Scholar</p>
+<div class="courses">
+<span class="courses-label">Coursework</span>
+<ul>
+<li>Deep Learning</li>
+<li>Advanced Real Analysis I & II</li>
+<li>Stochastic Processes</li>
+<li>Riemannian Geometry</li>
+<li>Statistical Learning I & II</li>
+<li>Hamiltonian Mechanics</li>
+<li>Nonlinear Optimization</li>
+</ul>
+</div>
 
 ### Awards
 
 <div class="entry small"><span class="role">Department of Statistics Doctoral Recruitment Award, University of Toronto</span><span class="date">2025</span></div>
 <div class="entry small"><span class="role">Western Graduate Research Scholarship</span><span class="date">2024–2025</span></div>
 <div class="entry small"><span class="role">The Coxeter Scholarship in Mathematics</span><span class="date">2023</span></div>
-<div class="entry small"><span class="role">Regents In-Course Scholarship II</span><span class="date">2022</span></div>
-<div class="entry small"><span class="role">Regents In-Course Scholarship I</span><span class="date">2021</span></div>
+<div class="entry small"><span class="role">Regents Scholarship II</span><span class="date">2022</span></div>
+<div class="entry small"><span class="role">Regents Scholarship I</span><span class="date">2021</span></div>
 
 ## Research {#research}
 
