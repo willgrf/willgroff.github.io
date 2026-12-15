@@ -2,7 +2,7 @@ name: "personal-website"
 title: "William Groff"
 description: |
   Personal website of William Groff, PhD student in Statistical Sciences at the University of Toronto.
-base_url: https://YOUR-GITHUB-USERNAME.github.io   # TODO: update once the repo exists
+base_url: https://willgrof.github.io   # TODO: update once the repo exists
 output_dir: "docs"
 favicon: images/favicon.svg
 navbar:
