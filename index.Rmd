@@ -203,7 +203,13 @@ We built on existing work in covariance estimation by adapting the generalized l
 ### Service
 
 <div class="entry"><span class="role">President, [Statistics Graduate Student Union (SGSU)](https://sgsu-uoft.github.io/)</span><span class="date">2026–2027</span></div>
-<p class="entry-desc">Organizing a wide variety of academic and social events for graduate students in the Department of Statistical Sciences.</p>
+<p class="entry-desc">Organizing a wide variety of academic and social events for graduate students in the Department of Statistical Sciences. Representing the interests of the Statistical Sciences grad students at the broader [UTGSU](https://utgsu.ca/) assembly meetings.</p>
+
+<div class="entry"><span class="role">TA Panelist, Statistical Sciences Graduate Orientation</span><span class="date">2026</span></div>
+<p class="entry-desc">Shared advice and lessons from my experience working as a TA with the department's incoming master's and PhD graduate students at their orientation day.</p>
+
+<div class="entry"><span class="role">Volunteer, Statistical Sciences Graduate Open House</span><span class="date">2026</span></div>
+<p class="entry-desc">Assisted with the 2026 department of Statistical Sciences graduate program open house. Helped sign students in at the welcome table and participated in networking and information sessions throughout the day.</p>
 
 <div class="entry"><span class="role">Organizing Committee, [Statistics Graduate Student Research Day](https://sgsu-uoft.github.io/ResearchDay2026/)</span><span class="date">2026</span></div>
 <p class="entry-desc">Assisted with organizing the Statistics Graduate Student Union's annual research day.</p>
